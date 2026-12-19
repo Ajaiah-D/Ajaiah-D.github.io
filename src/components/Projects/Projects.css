@@ -33,3 +33,10 @@
     margin-top: 3.5rem;
   }
 }
+
+/* An odd last card fills the row instead of leaving a gap beside it. */
+@media (min-width: 901px) {
+  .projects__list > .reveal:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}

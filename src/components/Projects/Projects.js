@@ -8,7 +8,7 @@ import './Projects.css'
 const Projects = () => {
   if (!projects.length) return null
 
-  const featured = projects.filter((project) => project.featured && project.image)
+  const featured = projects.filter((project) => project.images?.length)
   const rest = projects.filter((project) => !featured.includes(project))
 
   return (
