@@ -1,21 +1,27 @@
 {
   "files": {
-    "main.css": "/static/css/main.f615a0e0.css",
-    "main.js": "/static/js/main.9525a545.js",
+    "main.css": "/static/css/main.463261c5.css",
+    "main.js": "/static/js/main.e6edc5c1.js",
     "static/media/economic_indicators.png": "/static/media/economic_indicators.ac8b4b6fbb01f162e845.png",
     "static/media/portfolio_analysis.png": "/static/media/portfolio_analysis.72de1897519f6c6ba11f.png",
-    "static/media/scouting_hub.png": "/static/media/scouting_hub.26883e9529ebc21cd276.png",
     "static/media/healthcare_dashboard.png": "/static/media/healthcare_dashboard.8c6e51a42fc901ac15af.png",
-    "static/media/basketball_iq.png": "/static/media/basketball_iq.b1fc98e9ca4658e734e9.png",
-    "static/media/translation_engine.png": "/static/media/translation_engine.7a8aa3a3ac285bf84600.png",
+    "static/media/basketball_scouting.webp": "/static/media/basketball_scouting.3bf50034fcf7dc0d8683.webp",
+    "static/media/cfpb_service.webp": "/static/media/cfpb_service.f5ac261b07979638fa8d.webp",
+    "static/media/scouting_lineup.webp": "/static/media/scouting_lineup.ac4fd1d528681f0515f7.webp",
+    "static/media/scouting_threats.webp": "/static/media/scouting_threats.238e22b9d733564fb23e.webp",
+    "static/media/basketball_compare.webp": "/static/media/basketball_compare.ecb48f478cacfab6ebae.webp",
+    "static/media/cfpb_overview.webp": "/static/media/cfpb_overview.2df6168a5cc07670fbf0.webp",
+    "static/media/scouting_player.webp": "/static/media/scouting_player.bead79d583d30927aa55.webp",
+    "static/media/basketball_leaders.webp": "/static/media/basketball_leaders.ca2c09047014d924a814.webp",
     "static/media/Coursera.png": "/static/media/Coursera.76bb0eb581ac4f118ca8.png",
-    "static/media/Ajaiah_Darlington_Resume.pdf": "/static/media/Ajaiah_Darlington_Resume.6f4c704a248938975689.pdf",
+    "static/media/cfpb_signal.webp": "/static/media/cfpb_signal.cd4e9ba44e2e1fc7484b.webp",
+    "static/media/Ajaiah_Darlington_Resume.pdf": "/static/media/Ajaiah_Darlington_Resume.0c5c359740d613be1d54.pdf",
     "index.html": "/index.html",
-    "main.f615a0e0.css.map": "/static/css/main.f615a0e0.css.map",
-    "main.9525a545.js.map": "/static/js/main.9525a545.js.map"
+    "main.463261c5.css.map": "/static/css/main.463261c5.css.map",
+    "main.e6edc5c1.js.map": "/static/js/main.e6edc5c1.js.map"
   },
   "entrypoints": [
-    "static/css/main.f615a0e0.css",
-    "static/js/main.9525a545.js"
+    "static/css/main.463261c5.css",
+    "static/js/main.e6edc5c1.js"
   ]
 }
