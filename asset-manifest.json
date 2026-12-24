@@ -1,27 +1,27 @@
 {
   "files": {
-    "main.css": "/static/css/main.463261c5.css",
-    "main.js": "/static/js/main.e6edc5c1.js",
-    "static/media/economic_indicators.png": "/static/media/economic_indicators.ac8b4b6fbb01f162e845.png",
-    "static/media/portfolio_analysis.png": "/static/media/portfolio_analysis.72de1897519f6c6ba11f.png",
+    "main.css": "/static/css/main.ada18707.css",
+    "main.js": "/static/js/main.8198506c.js",
     "static/media/healthcare_dashboard.png": "/static/media/healthcare_dashboard.8c6e51a42fc901ac15af.png",
-    "static/media/basketball_scouting.webp": "/static/media/basketball_scouting.3bf50034fcf7dc0d8683.webp",
+    "static/media/basketball_scouting.webp": "/static/media/basketball_scouting.51d5dc166abbe229f1e8.webp",
+    "static/media/basketball_home.webp": "/static/media/basketball_home.5e8a59a3c718a274b45d.webp",
+    "static/media/holdings_workbench.webp": "/static/media/holdings_workbench.b6a2e3284f2bc9973b2e.webp",
+    "static/media/scouting_lineup.webp": "/static/media/scouting_lineup.31cff81d2cbae36e2e47.webp",
     "static/media/cfpb_service.webp": "/static/media/cfpb_service.f5ac261b07979638fa8d.webp",
-    "static/media/scouting_lineup.webp": "/static/media/scouting_lineup.ac4fd1d528681f0515f7.webp",
-    "static/media/scouting_threats.webp": "/static/media/scouting_threats.238e22b9d733564fb23e.webp",
-    "static/media/basketball_compare.webp": "/static/media/basketball_compare.ecb48f478cacfab6ebae.webp",
+    "static/media/scouting_matchup.webp": "/static/media/scouting_matchup.f4492d07a126547fc930.webp",
+    "static/media/holdings_home.webp": "/static/media/holdings_home.850f8c64bc5772050ec8.webp",
+    "static/media/scouting_player.webp": "/static/media/scouting_player.225d0c2a80b937832b71.webp",
+    "static/media/basketball_compare.webp": "/static/media/basketball_compare.b1da9de2ae0a9bedb30b.webp",
     "static/media/cfpb_overview.webp": "/static/media/cfpb_overview.2df6168a5cc07670fbf0.webp",
-    "static/media/scouting_player.webp": "/static/media/scouting_player.bead79d583d30927aa55.webp",
-    "static/media/basketball_leaders.webp": "/static/media/basketball_leaders.ca2c09047014d924a814.webp",
     "static/media/Coursera.png": "/static/media/Coursera.76bb0eb581ac4f118ca8.png",
     "static/media/cfpb_signal.webp": "/static/media/cfpb_signal.cd4e9ba44e2e1fc7484b.webp",
     "static/media/Ajaiah_Darlington_Resume.pdf": "/static/media/Ajaiah_Darlington_Resume.0c5c359740d613be1d54.pdf",
     "index.html": "/index.html",
-    "main.463261c5.css.map": "/static/css/main.463261c5.css.map",
-    "main.e6edc5c1.js.map": "/static/js/main.e6edc5c1.js.map"
+    "main.ada18707.css.map": "/static/css/main.ada18707.css.map",
+    "main.8198506c.js.map": "/static/js/main.8198506c.js.map"
   },
   "entrypoints": [
-    "static/css/main.463261c5.css",
-    "static/js/main.e6edc5c1.js"
+    "static/css/main.ada18707.css",
+    "static/js/main.8198506c.js"
   ]
 }
