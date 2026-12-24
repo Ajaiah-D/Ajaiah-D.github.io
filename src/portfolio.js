@@ -151,7 +151,7 @@ export const projects = [
     summary:
       'Five soccer YouTube channels compared on reach, posting volume and engagement, through BigQuery and dbt.',
     description:
-      'A pipeline that compares five major soccer YouTube channels (B/R Football, CBS Sports Golazo, The Athletic FC, Tifo Football, Copa90) on reach, posting volume and engagement. It pulls channel stats and every upload from the last 100 days through the YouTube Data API into Google BigQuery, models them with dbt behind 26 data checks, and shows the results in a Streamlit dashboard. In a November 2026 snapshot of 1,746 recent uploads, Tifo\'s typical video drew 327,000 views, 29 times B/R Football\'s, while CBS Sports Golazo posted almost 100 videos a week and B/R had the most engaged audience, with likes and comments equal to 3.5% of views.',
+      'A pipeline that compares five major soccer YouTube channels (B/R Football, CBS Sports Golazo, The Athletic FC, Tifo Football, Copa90) on reach, posting volume and engagement. It pulls channel stats and every upload from the last 100 days through the YouTube Data API into Google BigQuery, models them with dbt behind 19 data checks, and shows the results in a Streamlit dashboard. In a November 2026 snapshot of 1,746 recent uploads, Tifo\'s typical video drew 327,000 views, 29 times B/R Football\'s, while CBS Sports Golazo posted almost 100 videos a week and B/R had the most engaged audience, with likes and comments equal to 3.5% of views.',
     stack: ['Python', 'YouTube Data API', 'BigQuery', 'dbt', 'SQL', 'Streamlit', 'Plotly', 'pytest'],
     sourceCode: 'https://github.com/Ajaiah-D/soccer-media-benchmarking',
     livePreview: 'https://soccer-media-benchmarking.streamlit.app/'
