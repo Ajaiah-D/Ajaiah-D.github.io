@@ -1,11 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#0a0a0a"/>
-  <line x1="186" y1="300" x2="326" y2="300" stroke="#f0eeeb" stroke-opacity="0.85" stroke-width="22" stroke-linecap="round"/>
-  <polyline points="132,392 256,124 380,392" fill="none" stroke="#fc88e5" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="132" cy="392" r="40" fill="#fc88e5"/>
-  <circle cx="132" cy="392" r="17" fill="#0a0a0a"/>
-  <circle cx="256" cy="124" r="40" fill="#fc88e5"/>
-  <circle cx="256" cy="124" r="17" fill="#0a0a0a"/>
-  <circle cx="380" cy="392" r="40" fill="#fc88e5"/>
-  <circle cx="380" cy="392" r="17" fill="#0a0a0a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="2" fill="#fc88e5"/>
+  <path d="M4.5 26H9.7L15.6 11.2 22.3 26H27.5L18.5 6H12.5Z" fill="#131315"/>
+  <path d="M10.5 24 12.18 19.8 17.58 15.5 19.47 19.7Z" fill="#fff"/>
 </svg>
