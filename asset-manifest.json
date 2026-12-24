@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.ada18707.css",
-    "main.js": "/static/js/main.8198506c.js",
+    "main.js": "/static/js/main.eea99843.js",
     "static/media/healthcare_dashboard.png": "/static/media/healthcare_dashboard.8c6e51a42fc901ac15af.png",
     "static/media/basketball_scouting.webp": "/static/media/basketball_scouting.51d5dc166abbe229f1e8.webp",
     "static/media/basketball_home.webp": "/static/media/basketball_home.5e8a59a3c718a274b45d.webp",
@@ -15,13 +15,13 @@
     "static/media/cfpb_overview.webp": "/static/media/cfpb_overview.2df6168a5cc07670fbf0.webp",
     "static/media/Coursera.png": "/static/media/Coursera.76bb0eb581ac4f118ca8.png",
     "static/media/cfpb_signal.webp": "/static/media/cfpb_signal.cd4e9ba44e2e1fc7484b.webp",
-    "static/media/Ajaiah_Darlington_Resume.pdf": "/static/media/Ajaiah_Darlington_Resume.0c5c359740d613be1d54.pdf",
+    "static/media/Ajaiah_Darlington_Resume.pdf": "/static/media/Ajaiah_Darlington_Resume.54aebc0f6bcf0595f46e.pdf",
     "index.html": "/index.html",
     "main.ada18707.css.map": "/static/css/main.ada18707.css.map",
-    "main.8198506c.js.map": "/static/js/main.8198506c.js.map"
+    "main.eea99843.js.map": "/static/js/main.eea99843.js.map"
   },
   "entrypoints": [
     "static/css/main.ada18707.css",
-    "static/js/main.8198506c.js"
+    "static/js/main.eea99843.js"
   ]
 }
