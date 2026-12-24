@@ -9,12 +9,10 @@ const About = () => {
 
   return (
     <section id="about" className="about">
-      <div className="about__glow" aria-hidden="true" />
-      <div className="about__grid-bg" aria-hidden="true" />
 
       <div className="about__inner">
         <div className="about__text">
-          <p className="about__eyebrow">New York · Open to data roles</p>
+          <p className="about__eyebrow">NYC metro area · Open to data roles</p>
           {name && (
             <h1 className="about__name">
               {name}

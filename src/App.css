@@ -15,7 +15,7 @@
   --glow: rgba(252, 136, 229, 0.16);
   --pill-bg: rgba(252, 136, 229, 0.1);
   --font-display: 'Space Grotesk', 'Inter', sans-serif;
-  --content-max: 1320px;
+  --content-max: 1480px;
   --gutter: clamp(1.5rem, 4vw, 3rem);
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
@@ -210,3 +210,32 @@ a {
     padding: 4.5rem var(--gutter);
   }
 }
+
+/* ========== Page background, wider layout and compact project cards ========== */
+:root { --haze: rgba(252,136,229,.24); }
+html[data-theme='dark'] { --bg-main: #0a0a0a; --bg-panel: #131313; --border-color: #262626;
+  --header-bg: rgba(10,10,10,.8); --text-secondary: #a8a8a8;
+  --haze: rgba(252,136,229,.13); }
+html { background-color: var(--bg-main); }
+body { background: none; }
+.app { position: relative; }
+.app .featured__description, .app .project__description { font-size: 1.05rem; color: var(--text-primary); opacity: .86; }
+.app .featured__links, .app .project__links { margin-top: 0; }
+.app .featured__body, .app .project__body { justify-content: flex-start; }
+.app .more { margin-top: 1rem; border-top: 1px solid var(--border-color); padding-top: .4rem; }
+.app .more summary { cursor: pointer; padding: .6rem 0; font-family: var(--font-display); font-weight: 500; font-size: .92rem; color: var(--text-secondary); }
+.app .more summary:hover { color: var(--text-accent); }
+.app .more p { margin: .3rem 0 0; font-size: .95rem; color: var(--text-secondary); }
+.app .more ul { margin-bottom: .6rem; }
+.app .project__body { margin-top: 0; }
+@media (min-width: 901px) {
+  .app .projects__featured > .reveal:first-child { grid-column: 1 / -1; }
+  .app .featured--lead { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); }
+  .app .featured--lead .featured__media { border-bottom: 0; border-right: 1px solid var(--border-color); align-self: start; }
+  .app .featured--lead .featured__body { justify-content: center; padding: 2.5rem 2.75rem; }
+  .app .featured--lead .featured__title { font-size: clamp(1.7rem, 2.4vw, 2.3rem); }
+  .app .featured--lead .featured__description { font-size: 1.15rem; }
+  .app .projects__list > .reveal { align-self: start; }
+}
+
+html[data-theme='light'] { --text-secondary: #5c545b; }

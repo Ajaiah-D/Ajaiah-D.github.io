@@ -23,7 +23,7 @@ const Projects = () => {
         <div className="projects__featured">
           {featured.map((project, index) => (
             <Reveal key={project.name}>
-              <FeaturedProject project={project} eager={index < 2} />
+              <FeaturedProject project={project} eager={index < 3} lead={index === 0} />
             </Reveal>
           ))}
         </div>
@@ -36,9 +36,9 @@ const Projects = () => {
           </Reveal>
 
           <div className="projects__list">
-            {rest.map((project, index) => (
+            {rest.map((project) => (
               <Reveal key={project.name}>
-                <ProjectContainer project={project} index={index} />
+                <ProjectContainer project={project} />
               </Reveal>
             ))}
           </div>

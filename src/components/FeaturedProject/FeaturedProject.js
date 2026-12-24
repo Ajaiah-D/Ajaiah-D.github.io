@@ -5,8 +5,8 @@ import './FeaturedProject.css'
 
 const SLIDE_MS = 4500
 
-const FeaturedProject = ({ project, eager = false }) => {
-  const { name, description, stack, sourceCode, livePreview, liveLabel = 'Live demo', images } = project
+const FeaturedProject = ({ project, eager = false, lead = false }) => {
+  const { name, summary, description, stack, sourceCode, livePreview, liveLabel = 'Live demo', images } = project
   const primaryLink = livePreview || sourceCode
   const hasSlides = images.length > 1
 
@@ -57,7 +57,7 @@ const FeaturedProject = ({ project, eager = false }) => {
   )
 
   return (
-    <article className="featured">
+    <article className={`featured${lead ? ' featured--lead' : ''}`}>
       <div
         className="featured__media"
         ref={mediaRef}
@@ -101,17 +101,7 @@ const FeaturedProject = ({ project, eager = false }) => {
           )}
         </h3>
 
-        <p className="featured__description">{description}</p>
-
-        {stack && (
-          <ul className="featured__stack">
-            {stack.map((tech) => (
-              <li key={tech} className="featured__stack-item">
-                {tech}
-              </li>
-            ))}
-          </ul>
-        )}
+        <p className="featured__description">{summary}</p>
 
         <div className="featured__links">
           {sourceCode && (
@@ -137,6 +127,20 @@ const FeaturedProject = ({ project, eager = false }) => {
             </a>
           )}
         </div>
+
+        <details className="more">
+          <summary>How it's built</summary>
+          <p>{description}</p>
+        {stack && (
+          <ul className="featured__stack">
+            {stack.map((tech) => (
+              <li key={tech} className="featured__stack-item">
+                {tech}
+              </li>
+            ))}
+          </ul>
+        )}
+        </details>
       </div>
     </article>
   )

@@ -3,14 +3,12 @@ import GitHubIcon from '@mui/icons-material/GitHub'
 import LaunchIcon from '@mui/icons-material/Launch'
 import './ProjectContainer.css'
 
-const ProjectContainer = ({ project, index }) => {
-  const { name, subtitle, description, stack, sourceCode, livePreview, inProgress } = project
+const ProjectContainer = ({ project }) => {
+  const { name, summary, subtitle, description, stack, sourceCode, livePreview, inProgress } = project
   const primaryLink = livePreview || sourceCode
 
   return (
     <article className="project">
-      <span className="project__index">{String(index + 1).padStart(2, '0')}</span>
-
       <div className="project__body">
         <h3 className="project__title">
           {primaryLink ? (
@@ -25,17 +23,7 @@ const ProjectContainer = ({ project, index }) => {
 
         {subtitle && <h4 className="project__subtitle">{subtitle}</h4>}
 
-        <p className="project__description">{description}</p>
-
-        {stack && (
-          <ul className="project__stack">
-            {stack.map((tech) => (
-              <li key={tech} className="project__stack-item">
-                {tech}
-              </li>
-            ))}
-          </ul>
-        )}
+        <p className="project__description">{summary}</p>
 
         <div className="project__links">
           {sourceCode && (
@@ -61,6 +49,20 @@ const ProjectContainer = ({ project, index }) => {
             </a>
           )}
         </div>
+
+        <details className="more">
+          <summary>How it's built</summary>
+          <p>{description}</p>
+        {stack && (
+          <ul className="project__stack">
+            {stack.map((tech) => (
+              <li key={tech} className="project__stack-item">
+                {tech}
+              </li>
+            ))}
+          </ul>
+        )}
+        </details>
       </div>
     </article>
   )

@@ -5,11 +5,13 @@ import Experience from './components/Experience/Experience'
 import Projects from './components/Projects/Projects'
 import Certificates from './components/Certificates/Certificates'
 import Contact from './components/Contact/Contact'
+import Backdrop from './components/Backdrop/Backdrop'
 import { about } from './portfolio'
 
 function App() {
   return (
     <div className="app">
+      <Backdrop />
       <Header />
       <main>
         <About />
