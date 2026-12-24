@@ -56,6 +56,13 @@
   color: var(--text-secondary);
 }
 
+.job__summary {
+  margin-top: 1rem;
+  max-width: 720px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
 .job__points {
   margin: 1rem 0 0;
   padding-left: 1.1rem;

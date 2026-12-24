@@ -27,10 +27,16 @@
   font-size: 1.05rem;
   letter-spacing: -0.01em;
   color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  white-space: nowrap;
 }
 
-.header-logo__dot {
-  color: var(--text-accent);
+.header-logo__mark {
+  width: 30px;
+  height: 30px;
+  flex: none;
 }
 
 .header-nav {

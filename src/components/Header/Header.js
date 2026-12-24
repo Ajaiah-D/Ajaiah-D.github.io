@@ -26,7 +26,12 @@ const Header = () => {
   return (
     <header className={`site-header ${scrolled ? 'site-header--scrolled' : ''}`}>
       <a href="#about" className="header-logo" onClick={() => setMenuOpen(false)}>
-        ajaiah<span className="header-logo__dot">.</span>darlington
+        <svg className="header-logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="2" fill="#fc88e5" />
+          <path d="M4.5 26H9.7L15.6 11.2 22.3 26H27.5L18.5 6H12.5Z" fill="#131315" />
+          <path d="M10.5 24 12.18 19.8 17.58 15.5 19.47 19.7Z" fill="#fff" />
+        </svg>
+        Ajaiah Darlington
       </a>
 
       <nav className={`header-nav ${menuOpen ? 'header-nav--open' : ''}`}>

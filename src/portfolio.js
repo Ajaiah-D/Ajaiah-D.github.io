@@ -44,9 +44,9 @@ export const experience = [
     dates: 'Sep 2025 - Present',
     current: true,
     points: [
-      'Validate and reconcile pension and benefits records across internal insurance systems, keeping regulated data accurate and compliant.',
-      'Built Excel macros and mail-merge templates that automate data entry and formatting for the team\'s recurring correspondence, saving about 1 to 2 hours a week.',
-      'Run a weekly follow-up report from database exports, finding people whose retirement documents have not come back and processing each follow-up.'
+      'Built Excel macros and mail-merge templates that automate data entry and formatting for the team\'s recurring correspondence. They\'re reusable, so new examiners can be added without breaking anything.',
+      'Validate and reconcile records across internal systems, tracking down discrepancies and correcting them.',
+      'Run a weekly report from database exports to find outstanding items and process the follow-ups.'
     ]
   },
   {
@@ -54,10 +54,13 @@ export const experience = [
     company: 'IBM',
     location: 'New York, NY',
     dates: 'Sep 2022 - May 2024',
+    summary: 'Co-op role while finishing my computer science degree.',
     points: [
-      'Automated an end-to-end reporting workflow in Python and SQL, turning a multi-day manual process into same-day delivery and eliminating recurring data inconsistencies.',
-      'Wrote and optimized SQL to extract, transform, and validate data from multiple source systems, feeding scheduled Power BI refreshes and tracing reporting discrepancies back to their root cause.',
-      'Built and maintained Power BI and Tableau dashboards presented to leadership across 6+ cross-functional teams.'
+      'Rebuilt a multi-day manual reporting process as an automated Python and SQL workflow. Reports went out the same day, without the recurring inconsistencies the manual process introduced.',
+      'Wrote a Bash script that restored key Splunk services after system reboots, cutting recovery time from 7.5 to 3 minutes.',
+      'Wrote and optimized SQL to pull, transform and validate data from multiple source systems, building the datasets behind scheduled Power BI refreshes.',
+      'Traced reporting discrepancies from dashboards back to source data, fixed the root causes and documented the fixes.',
+      'Designed and maintained Power BI and Tableau dashboards presented to leadership across 6+ cross-functional teams.'
     ]
   }
 ]

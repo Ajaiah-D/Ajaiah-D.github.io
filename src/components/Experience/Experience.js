@@ -13,7 +13,7 @@ const Experience = () => {
       </Reveal>
 
       <div className="experience__list">
-        {experience.map(({ role, company, location, dates, current, points }) => (
+        {experience.map(({ role, company, location, dates, current, summary, points }) => (
           <Reveal key={`${company}-${role}`}>
             <article className="job">
               <div className="job__meta">
@@ -26,6 +26,7 @@ const Experience = () => {
                   {role} <span className="job__company">· {company}</span>
                 </h3>
                 {location && <p className="job__location">{location}</p>}
+                {summary && <p className="job__summary">{summary}</p>}
 
                 {points && (
                   <ul className="job__points">
