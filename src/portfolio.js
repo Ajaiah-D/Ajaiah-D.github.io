@@ -127,9 +127,9 @@ export const projects = [
   {
     name: 'Scouting Hub',
     summary:
-      'Search about 17,300 soccer players, or pick two teams and see where each is weak, with the evidence behind it. Built with Thomas Tsangou.',
+      'Search about 14,900 soccer players, or pick two teams and see where each is weak, with the evidence behind it. Built with Thomas Tsangou.',
     description:
-      'A live scouting app for soccer players and teams, built with Thomas Tsangou. It covers about 17,300 players across 19 leagues, stored in Google BigQuery. Player pages rank a player\'s per-90 stats against others in his role and find his closest matches by style and position. Team pages cover 16 of those leagues and show the most regular eleven on a pitch, the season match by match, and the weaknesses that held up when I tested them. Pick an opponent and the matchup page shows how each side can hurt the other, who to watch, and the evidence behind it.',
+      'A live scouting app for soccer players and teams, built with Thomas Tsangou. It covers about 14,900 players across 19 leagues, stored in Google BigQuery. Player pages rank a player\'s per-90 stats against others in his role and find his closest matches by style and position. Team pages cover 16 of those leagues and show the most regular eleven on a pitch, the season match by match, and the weaknesses that held up when I tested them. Pick an opponent and the matchup page shows how each side can hurt the other, who to watch, and the evidence behind it.',
     stack: ['Python', 'pandas', 'NumPy', 'BeautifulSoup', 'BigQuery', 'Google Cloud Storage', 'Streamlit', 'Plotly', 'Docker'],
     images: [
       { src: shotScoutingLineup, alt: 'Scouting Hub team page for Arsenal in 2025-26: the most regular eleven on a pitch with player photos, where chances come from, and one bar per match for the season' },
